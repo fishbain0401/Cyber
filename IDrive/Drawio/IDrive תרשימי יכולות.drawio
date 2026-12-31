@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="14">
+<mxfile host="app.diagrams.net" pages="16">
   <diagram name="הרשמה והתחברות" id="p1">
     <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
       <root>
@@ -50,9 +50,6 @@
         <mxCell id="n11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FADF94;strokeColor=#C39A1F;" value="בדיקת תקינות" vertex="1">
           <mxGeometry height="84" width="84" x="23" y="139" as="geometry"/>
         </mxCell>
-        <mxCell id="n12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" value="ניהול בסיס נתונים" vertex="1">
-          <mxGeometry height="84" width="84" x="115" y="316" as="geometry"/>
-        </mxCell>
         <mxCell id="n13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A3C6F7;strokeColor=#4276C0;" value="הצפנה/פענוח" vertex="1">
           <mxGeometry height="84" width="84" x="670" y="53" as="geometry"/>
         </mxCell>
@@ -80,9 +77,6 @@
         <mxCell id="n21" edge="1" parent="1" source="n10" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" target="n11" value="">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="n22" edge="1" parent="1" source="n10" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" target="n12" value="">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
         <mxCell id="n23" edge="1" parent="1" source="n15" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" target="n13" value="">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
@@ -93,12 +87,6 @@
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n26" edge="1" parent="1" source="n16" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" target="n17" value="">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="n27" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" value="DB" vertex="1">
-          <mxGeometry height="76" width="76" x="112" y="485" as="geometry"/>
-        </mxCell>
-        <mxCell id="n28" edge="1" parent="1" source="n12" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" target="n27" value="">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n29" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;strokeColor=#4A5462;" value="משתמש" vertex="1">
@@ -520,9 +508,6 @@
         <mxCell id="n11" value="בדיקת תקינות" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FADF94;strokeColor=#C39A1F;" vertex="1" parent="1">
           <mxGeometry x="31" y="77" width="84" height="84" as="geometry"/>
         </mxCell>
-        <mxCell id="n12" value="ניהול בסיס נתונים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
-          <mxGeometry x="49" y="325" width="84" height="84" as="geometry"/>
-        </mxCell>
         <mxCell id="n13" value="ניהול קבצים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1">
           <mxGeometry x="157" y="326" width="84" height="84" as="geometry"/>
         </mxCell>
@@ -553,9 +538,6 @@
         <mxCell id="n24" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n11">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="n25" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n12">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
         <mxCell id="n26" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n13">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
@@ -569,12 +551,6 @@
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n32" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n19" target="n20">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="n33" value="DB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
-          <mxGeometry x="45" y="484" width="76" height="76" as="geometry"/>
-        </mxCell>
-        <mxCell id="n34" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n12" target="n33">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n35" value="תיקיית אחסון" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1">
@@ -638,9 +614,6 @@
         <mxCell id="n11" value="בדיקת תקינות" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FADF94;strokeColor=#C39A1F;" vertex="1" parent="1">
           <mxGeometry x="34" y="152" width="84" height="84" as="geometry"/>
         </mxCell>
-        <mxCell id="n12" value="ניהול בסיס נתונים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
-          <mxGeometry x="88" y="330" width="84" height="84" as="geometry"/>
-        </mxCell>
         <mxCell id="n13" value="הצפנה/פענוח" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A3C6F7;strokeColor=#4276C0;" vertex="1" parent="1">
           <mxGeometry x="652" y="45" width="84" height="84" as="geometry"/>
         </mxCell>
@@ -671,9 +644,6 @@
         <mxCell id="n22" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n11">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="n23" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n12">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
         <mxCell id="n24" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n15" target="n13">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
@@ -687,12 +657,6 @@
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n28" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n17" target="n18">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-        <mxCell id="n29" value="DB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
-          <mxGeometry x="87" y="478" width="76" height="76" as="geometry"/>
-        </mxCell>
-        <mxCell id="n30" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n12" target="n29">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
         <mxCell id="n31" value="משתמש" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;strokeColor=#4A5462;" vertex="1" parent="1">
@@ -803,6 +767,104 @@
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
       <mxCell id="x1" value="ניהול קבצים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1"><mxGeometry x="210" y="330" width="84" height="84" as="geometry"/></mxCell><mxCell id="x2" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="x1"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="x3" value="תיקיית אחסון" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1"><mxGeometry x="218" y="480" width="76" height="76" as="geometry"/></mxCell><mxCell id="x4" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="x1" target="x3"><mxGeometry relative="1" as="geometry"/></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="העברת תיקייה" id="moveFolder">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="n2" value="העברת תיקייה" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#1B1F24;" vertex="1" parent="1">
+          <mxGeometry x="368" y="-110" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3" value="שרת" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#1B1F24;" vertex="1" parent="1">
+          <mxGeometry x="70" y="-39" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="n4" value="" style="html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="440" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="n5" value="לקוח" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#1B1F24;" vertex="1" parent="1">
+          <mxGeometry x="665" y="-36" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="n6" value="" style="html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;" vertex="1" parent="1">
+          <mxGeometry x="595" y="3" width="440" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="n7" value="תקשורת" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A8E0E6;strokeColor=#2F95A2;" vertex="1" parent="1">
+          <mxGeometry x="323" y="184" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n8" value="הצפנה/פענוח" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A3C6F7;strokeColor=#4276C0;" vertex="1" parent="1">
+          <mxGeometry x="283" y="45" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n9" value="פרוטוקול" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A9DBAB;strokeColor=#4F9E5B;" vertex="1" parent="1">
+          <mxGeometry x="133" y="37" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n10" value="לוגיקה" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FABB8C;strokeColor=#CC7033;" vertex="1" parent="1">
+          <mxGeometry x="152" y="181" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n11" value="בדיקת תקינות" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FADF94;strokeColor=#C39A1F;" vertex="1" parent="1">
+          <mxGeometry x="12" y="140" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n12" value="ניהול בסיס נתונים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
+          <mxGeometry x="86" y="331" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n13" value="הצפנה/פענוח" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A3C6F7;strokeColor=#4276C0;" vertex="1" parent="1">
+          <mxGeometry x="697" y="48" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n14" value="פרוטוקול" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A9DBAB;strokeColor=#4F9E5B;" vertex="1" parent="1">
+          <mxGeometry x="842" y="38" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n15" value="תקשורת" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#A8E0E6;strokeColor=#2F95A2;" vertex="1" parent="1">
+          <mxGeometry x="623" y="171" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n16" value="לוגיקה" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#FABB8C;strokeColor=#CC7033;" vertex="1" parent="1">
+          <mxGeometry x="778" y="169" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n17" value="ממשק משתמש" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7B8CB;strokeColor=#C4567A;" vertex="1" parent="1">
+          <mxGeometry x="919" y="168" width="84" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="n18" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n7" target="n8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n19" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n8" target="n9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n20" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n9" target="n10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n21" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n22" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="n12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n23" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n15" target="n13">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n24" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n13" target="n14">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n25" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n14" target="n16">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n26" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n16" target="n17">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n27" value="DB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#CDBBF2;strokeColor=#7C5DC2;" vertex="1" parent="1">
+          <mxGeometry x="73" y="478" width="76" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="n28" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n12" target="n27">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n29" value="משתמש" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;strokeColor=#4A5462;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="194" width="30" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="n30" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n17" target="n29">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="n31" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n7" target="n15">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      <mxCell id="x1" value="ניהול קבצים" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1"><mxGeometry x="201" y="329" width="84" height="84" as="geometry"/></mxCell><mxCell id="x2" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="n10" target="x1"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="x3" value="תיקיית אחסון" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=13;fontSize=13;fontColor=#1B1F24;fillColor=#D5E394;strokeColor=#899A2E;" vertex="1" parent="1"><mxGeometry x="218" y="480" width="76" height="76" as="geometry"/></mxCell><mxCell id="x4" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#4A5462;strokeWidth=1.25;" edge="1" parent="1" source="x1" target="x3"><mxGeometry relative="1" as="geometry"/></mxCell></root>
     </mxGraphModel>
   </diagram>
   <diagram name="שינוי שם תיקייה" id="p12">
